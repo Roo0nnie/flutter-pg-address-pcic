@@ -1,0 +1,41 @@
+name: ph_address_pcic
+description: Offline Flutter package for Philippine PSA/PSGC and PCIC address lookups with bundled province, municipality, and barangay data.
+version: 1.0.0
+homepage: https://github.com/Roo0nnie/flutter-pg-address-pcic
+repository: https://github.com/Roo0nnie/flutter-pg-address-pcic
+issue_tracker: https://github.com/Roo0nnie/flutter-pg-address-pcic/issues
+documentation: https://github.com/Roo0nnie/flutter-pg-address-pcic#readme
+
+topics:
+  - philippines
+  - address
+  - psgc
+  - pcic
+  - offline
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+platforms:
+  android:
+  ios:
+  linux:
+  macos:
+  windows:
+
+# Flutter-specific section
+flutter:
+  assets:
+    - lib/data/provinces.json
+    - lib/data/municipalities.json
+    - lib/data/barangays/
